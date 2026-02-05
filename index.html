@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razorpay Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Razorpay</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#payment-form">Payments</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#developers">Developers</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#support">Support</a></li>
+                </ul>
+            </nav>
+            <div class="auth">
+                <button class="login-btn">Login</button>
+                <button class="signup-btn">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h2>Accept Payments Online</h2>
+                        <p>Start accepting payments on your website or app with our easy-to-use APIs.</p>
+                        <button class="cta-button">Get Started</button>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Online Payment Illustration" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="payment-form" id="payment-form">
+            <div class="container">
+                <h3>Make a Payment</h3>
+                <form id="paymentForm">
+                    <div class="form-group">
+                        <label for="amount">Amount (INR)</label>
+                        <input type="number" id="amount" placeholder="Enter amount" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone" required>
+                    </div>
+                    <button type="submit" class="pay-button">Pay Now</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h3>Why Choose Razorpay?</h3>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <h4>Secure Payments</h4>
+                        <p>PCI DSS compliant with end-to-end encryption.</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Easy Integration</h4>
+                        <p>Integrate with just a few lines of code.</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Multiple Payment Methods</h4>
+                        <p>Support for cards, UPI, net banking, and more.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="content-section">
+            <div class="container">
+                <h3>Our Products</h3>
+                <p>Explore our comprehensive suite of payment solutions designed to meet all your business needs.</p>
+                <div class="product-grid">
+                    <div class="product">
+                        <h4>Payment Gateway</h4>
+                        <p>Accept payments online with our secure and reliable payment gateway.</p>
+                    </div>
+                    <div class="product">
+                        <h4>Payment Links</h4>
+                        <p>Create and share payment links instantly without any coding.</p>
+                    </div>
+                    <div class="product">
+                        <h4>Subscriptions</h4>
+                        <p>Set up recurring payments for your subscription-based services.</p>
+                    </div>
+                    <div class="product">
+                        <h4>Smart Collect</h4>
+                        <p>Collect payments via UPI, net banking, and cards with a single link.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="developers" class="content-section">
+            <div class="container">
+                <h3>Developer Tools</h3>
+                <p>Everything you need to integrate Razorpay into your application with ease.</p>
+                <div class="dev-grid">
+                    <div class="dev-item">
+                        <h4>API Documentation</h4>
+                        <p>Comprehensive API docs with examples in multiple languages.</p>
+                    </div>
+                    <div class="dev-item">
+                        <h4>SDKs</h4>
+                        <p>Official SDKs for Node.js, Python, Ruby, PHP, Java, and more.</p>
+                    </div>
+                    <div class="dev-item">
+                        <h4>Test Mode</h4>
+                        <p>Test your integration in our sandbox environment before going live.</p>
+                    </div>
+                    <div class="dev-item">
+                        <h4>Webhooks</h4>
+                        <p>Get real-time notifications for payment events.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="content-section">
+            <div class="container">
+                <h3>Resources</h3>
+                <p>Learn, build, and grow with our extensive collection of guides and resources.</p>
+                <div class="resource-grid">
+                    <div class="resource">
+                        <h4>Integration Guides</h4>
+                        <p>Step-by-step guides to integrate Razorpay with popular platforms.</p>
+                    </div>
+                    <div class="resource">
+                        <h4>API Reference</h4>
+                        <p>Detailed API reference with request/response examples.</p>
+                    </div>
+                    <div class="resource">
+                        <h4>Blog</h4>
+                        <p>Latest updates, tips, and best practices for online payments.</p>
+                    </div>
+                    <div class="resource">
+                        <h4>Community</h4>
+                        <p>Join our developer community for support and discussions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="support" class="content-section">
+            <div class="container">
+                <h3>Support</h3>
+                <p>We're here to help you succeed. Get the support you need, when you need it.</p>
+                <div class="support-grid">
+                    <div class="support-item">
+                        <h4>Help Center</h4>
+                        <p>Find answers to common questions and troubleshooting guides.</p>
+                    </div>
+                    <div class="support-item">
+                        <h4>Contact Us</h4>
+                        <p>Reach out to our support team for personalized assistance.</p>
+                    </div>
+                    <div class="support-item">
+                        <h4>Status Page</h4>
+                        <p>Check the current status of our services and systems.</p>
+                    </div>
+                    <div class="support-item">
+                        <h4>Live Chat</h4>
+                        <p>Chat with our support team in real-time for instant help.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Razorpay Clone. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to Razorpay</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="modal-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sign Up for Razorpay</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" placeholder="Create a password" required>
+                </div>
+                <div class="form-group">
+                    <label for="signupPhone">Phone</label>
+                    <input type="tel" id="signupPhone" placeholder="Enter your phone number" required>
+                </div>
+                <button type="submit" class="modal-btn">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
